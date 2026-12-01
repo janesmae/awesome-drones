@@ -56,6 +56,7 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
 * [FPVTune](https://github.com/chugzb/betaflight-pid-autotuning) - Betaflight blackbox log analysis and PID tuning guidance.
 * [Paparazzi](http://wiki.paparazziuav.org/wiki/Main_Page) - Software suite for UAVs, including ground control and autopilot.
 * [QGroundControl](http://qgroundcontrol.com/) - Ground Control Station for PX4 and ArduPilot based UAVs.
+* [Shramko Goggles Link](https://github.com/AndriiShramko/shramko-goggles-link) - Open-source tool that mirrors a PC screen into DJI Goggles 3 over USB, for flying FPV simulators in the goggles with head tracking.
 * [DroneRoute](https://droneroute.io) - Open-source web-based mission planner for DJI drones withKMZ export. Self-hostable.
 
 ### Simulators
