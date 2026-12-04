@@ -38,6 +38,7 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
     - [Autonomous Ground Vehicles](#autonomous-ground-vehicles)
   - [Unmanned Underwater Vehicles](#unmanned-underwater-vehicles)
 - [Visual Localization](#visual-localization)
+- [Regulations and place rules](#regulations-and-place-rules)
 
 ## Courses
 
@@ -254,6 +255,10 @@ List:
 *   [Drone-Satellite-Ground Three Platiform Localization](https://github.com/layumi/University1652-Baseline) 
 *   [ACM MM2023 Workshop: UAV in Multimedia](https://www.zdzheng.xyz/ACMMM2023Workshop/)
 *   [Visual Localization Leaderboard](https://github.com/layumi/University1652-Baseline/tree/master/State-of-the-art)
+
+## Regulations and place rules
+
+* [OpenPlaceRules](https://openplacerules.org) - Source-linked registry of place rules for drones, recording and related activities, with a static API.
 
 ## License
 
