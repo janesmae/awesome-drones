@@ -134,6 +134,7 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
 ### Platforms
 
 * [OpenUAV](https://openuav.eava.ee) - Open-souce UAV platform for research and development
+* [Joylink Robot](https://joylinkrobot.com/) - Industrial robotics, collaborative arms, and autonomous hardware automation resources.
 
 ### Remote Control Transmitters
 
