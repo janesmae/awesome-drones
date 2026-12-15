@@ -103,6 +103,7 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
 * [Libcyphal](https://github.com/OpenCyphal-Garage/libcyphal) - Portable reference implementation of the Cyphal protocol stack in C++ for embedded systems and Linux. Formerly known as LibUAVCAN.
 * [MAVLink](https://github.com/mavlink/mavlink) - Micro Air Vehicle Message Marshalling Library.
 * [MAVROS](https://github.com/mavlink/mavros) - MAVLink to ROS gateway with a proxy for Ground Control Station.
+* [YOLF](https://github.com/auraflaa/yolf) - Training-free adaptive small-object detection for high-resolution drone and aerial imagery (VisDrone benchmarks, CLI, Python API, and edge runtimes).
 
 ### Log Analysis
 
