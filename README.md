@@ -17,6 +17,7 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
 - [Software and Librairies](#software-and-librairies)
   - [Simulators](#simulators)
   - [Firmware for Transmitters](#firmware-for-transmitters)
+  - [Radio Link Firmware](#radio-link-firmware)
   - [Firmware for Flight Controllers](#firmware-for-flight-controllers)
   - [Libraries](#libraries)
   - [Log Analysis](#log-analysis)
@@ -76,6 +77,11 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
 
 * [FreedomTX](https://github.com/tbs-fpv/freedomtx) - Custom firmware for TBS Tango 2 based on OpenTX.
 * [OpenTX](http://www.open-tx.org/) - Highly configurable open source firmware for RC radio transmitters.
+
+### Radio Link Firmware
+
+* [ExpressLRS](https://github.com/ExpressLRS/ExpressLRS) - Open-source high-performance radio control link firmware.
+* [MurmurLRS](https://github.com/PotatoSpudowski/MurmurLRS) - Encrypted ExpressLRS fork with Ascon-128 packet encryption and keyed frequency hopping.
 
 ### Firmware for Flight Controllers
 
