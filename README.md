@@ -106,6 +106,7 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
 
 ### Log Analysis
 
+* [ArduPilot Log Doctor](https://github.com/Prateek-elec/ardupilot-log-doctor) - Offline pass / warn / fail health check for ArduPilot DataFlash logs, with a suggested fix for each problem and harmonic notch settings from the log.
 * [SmartTune CLI](https://github.com/raylanlin/smarttune-cli) - Multi-platform flight log analysis & tuning advisor for ArduPilot, Betaflight and PX4. Offline-first, designed for AI agents.
 
 ### Ground Control Stations
