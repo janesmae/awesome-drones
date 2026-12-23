@@ -122,6 +122,7 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
 ## Services
 
 * [AirMap](https://www.airmap.com/) - Aeronautical data & services to unmanned aircraft.
+* [DEPLOY](https://registry.deploy.report/drones) - Open, sourced registry of drones and other robots, with their makers, deployments, incidents, prices and regulations. Free API and CC BY 4.0 dataset.
 * [DroneDeploy](https://www.dronedeploy.com/) - Drone & UAV Mapping Software.
 * [FPVTune](https://fpvtune.com/) - Neural-network assistant for Betaflight PID tuning and FPV drone blackbox log analysis.
 * [Reboot Hub Drone Data](https://reboot-hub.com/pages/reboot-hub-data) - Public DJI pre-owned price-range and inspection-evidence reference with stated methodology and limitations.
