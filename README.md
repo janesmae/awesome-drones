@@ -103,6 +103,7 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
 * [Libcyphal](https://github.com/OpenCyphal-Garage/libcyphal) - Portable reference implementation of the Cyphal protocol stack in C++ for embedded systems and Linux. Formerly known as LibUAVCAN.
 * [MAVLink](https://github.com/mavlink/mavlink) - Micro Air Vehicle Message Marshalling Library.
 * [MAVROS](https://github.com/mavlink/mavros) - MAVLink to ROS gateway with a proxy for Ground Control Station.
+* [Q-NSAI Constraint Bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) - Zero-dependency Rust safety-envelope verifier (`288.9 ns/op`) with C-ABI FFI and ROS 2 wrapper for checking 3D kinematics, torque, power draw, and battery SoC bounds in real-time robotics and UAV control loops.
 
 ### Log Analysis
 
