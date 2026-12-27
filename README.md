@@ -248,6 +248,7 @@ List:
 
 ### Unmanned Underwater Vehicles
 
+* [Fiber Tether Calculators](https://www.fiberopticlinks.com/tools/) - Free planning calculators for ROVs and crawlers on a thin optical fiber tether: fiber length, cable drag, battery range and link faults.
 * [Geneinno](https://www.geneinno.com/) - Underwater drones.
 
 ## Visual Localization
