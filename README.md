@@ -53,7 +53,7 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
 ## Software and Libraries
 
 * [ArduPilot Mission Planner](https://github.com/ArduPilot/MissionPlanner) - Mission planner software.
-* [AvanSys Desktop](https://avansys.com.ar/desktop) - Commercial Windows and Mac software for agricultural drone mapping, weed detection and prescription export.
+* [AvanSys Desktop](https://avansys.com.ar/en/desktop) - Commercial Windows and Mac software for agricultural drone mapping, weed detection and prescription export.
 * [FPVTune](https://github.com/chugzb/betaflight-pid-autotuning) - Betaflight blackbox log analysis and PID tuning guidance.
 * [Paparazzi](http://wiki.paparazziuav.org/wiki/Main_Page) - Software suite for UAVs, including ground control and autopilot.
 * [QGroundControl](http://qgroundcontrol.com/) - Ground Control Station for PX4 and ArduPilot based UAVs.
