@@ -106,6 +106,7 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
 
 ### Log Analysis
 
+* [Hudhud](https://github.com/farsecpk/hudhud) - Checks PX4, ArduPilot and MAVLink flight logs for signs of GPS spoofing, jamming, command-link attacks and unsafe settings. Runs in Python or in the browser.
 * [SmartTune CLI](https://github.com/raylanlin/smarttune-cli) - Multi-platform flight log analysis & tuning advisor for ArduPilot, Betaflight and PX4. Offline-first, designed for AI agents.
 
 ### Ground Control Stations
