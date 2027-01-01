@@ -71,6 +71,7 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
 * [Parrot Sphinx](https://developer.parrot.com/docs/sphinx/index.html) - Simulator for Parrot ANAFI with physics and sensor emulation using Unreal Engine and Gazebo.
 * [RotorRush](http://rotorrush.com/) - :dollar: Formerly known as FPV Event. Subscription based simulator.
 * [VelociDrone](https://www.velocidrone.com/) - :dollar: Multiplayer FPV racing simulator.
+* [BotsTest AI Lab](https://ai.botstest.com/) - Free browser-based 3D robotics simulator with 74 official MuJoCo Menagerie robots, 35 3D scenes, 41 tiered tasks, and closed-loop PID/LQR/MPC/ADRC controllers.
 
 ### Firmware for Transmitters
 
