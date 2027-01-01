@@ -107,6 +107,7 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
 ### Log Analysis
 
 * [SmartTune CLI](https://github.com/raylanlin/smarttune-cli) - Multi-platform flight log analysis & tuning advisor for ArduPilot, Betaflight and PX4. Offline-first, designed for AI agents.
+* [Spectra PX4](https://danlil240.github.io/Spectra/px4-adapter.html) - Open-source desktop app for PX4 ULog flight logs and live MAVLink telemetry. Compares two flights, aligned at arming.
 
 ### Ground Control Stations
 
